@@ -1,0 +1,5 @@
+import {
+  "hxy-0214/bom_cpl_lint" @refs,
+}
+
+pkgtype(kind: "executable")
