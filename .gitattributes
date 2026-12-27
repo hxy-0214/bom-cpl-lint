@@ -1,0 +1,5 @@
+# Moon rewrites generated interfaces with LF on every platform.
+*.mbt text eol=lf
+*.mbti text eol=lf
+moon.mod text eol=lf
+moon.pkg text eol=lf
